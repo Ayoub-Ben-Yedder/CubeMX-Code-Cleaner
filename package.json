@@ -4,6 +4,12 @@
   "description": "Remove CubeMX-generated comments from C/C++ files.",
   "version": "0.0.1",
   "publisher": "Ayoub-Ben-Yedder",
+  "icon": "icon.png",
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ayoub-Ben-Yedder/CubeMX-Code-Cleaner"
+  },
 
   "engines": {
     "vscode": "^1.90.0"
